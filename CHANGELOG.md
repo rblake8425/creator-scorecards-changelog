@@ -4,6 +4,15 @@ Every production release of Creator Score Cards, newest first. Entries describe 
 
 <!-- New releases are inserted below this line automatically. -->
 
+## v1.9 · Nightly competitor tracking and trusted scores (November 30, 2026)
+
+- Tracked competitors now refresh automatically every night, so your competitive view is always current.
+- Channel audit scores are calculated entirely from verified data on the server, making them more trustworthy.
+- Niche benchmarks load faster.
+- Better accessibility: every icon button now has a clear name for screen readers.
+- Stricter automated quality checks on every change, plus removal of unused code.
+- AI features keep running smoothly after a provider model change.
+
 ## v1.8 · Reliability, privacy and smarter AI (November 30, 2026)
 
 - AI features now pick the right model for each task and each plan, which keeps answers fast and costs sustainable. Comment sentiment analysis is more accurate.
