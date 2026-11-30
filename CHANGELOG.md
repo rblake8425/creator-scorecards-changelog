@@ -1,0 +1,80 @@
+# Changelog
+
+Every production release of Creator Score Cards, newest first. Entries describe what changed for users and for the reliability of the service. Dates are US Eastern.
+
+<!-- New releases are inserted below this line automatically. -->
+
+## v1.8 · Reliability, privacy and smarter AI (November 30, 2026)
+
+- AI features now pick the right model for each task and each plan, which keeps answers fast and costs sustainable. Comment sentiment analysis is more accurate.
+- AI answers are cached, so repeat questions come back faster.
+- Searches are shared and cached for 24 hours, so common lookups are quicker and use fewer YouTube API calls.
+- The app bundle is about a third smaller, so pages load faster.
+- Fairer usage limits: hourly caps on AI and search per account, and limits that hold steady even when the YouTube API is under strain.
+- Outside services now time out and retry cleanly instead of hanging a page.
+- An alert fires when channel data goes stale, so problems are caught before users notice.
+- Clearer data-retention rules, with automatic cleanup of stored YouTube data on schedule.
+- Channel images load through the app itself, which is faster and more private for users.
+- Pricing page limits now match what each plan actually includes.
+- Stronger protection for connected-account credentials and sign-in sessions.
+- Terms of Service updated.
+
+## v1.7 · Billing and data-integrity hardening (November 29, 2026)
+
+- Hardened billing: subscription changes, cancellations and plan upgrades are handled more reliably. Paid users now change plans through a secure billing portal.
+- The cancel screen shows the correct number of days left in a billing period.
+- Top Lists and channel comparisons refresh on schedule again.
+- Account deletion now removes or anonymizes every piece of a user's data in one step.
+- Daily usage limits are enforced exactly, even under heavy simultaneous use.
+- Benchmarks and performance snapshots are calculated from verified data on the server.
+- A nightly check confirms billing records and account records agree.
+- Better error monitoring and a hardened health check.
+
+## v1.6 · Faster audits and saved history (November 29, 2026)
+
+- Every channel audit is now saved, so your dashboard's audit count and Recent Audits stay up to date.
+- Channel audits run once per view instead of once per tab, which makes them faster.
+- Pages recover on their own after an update instead of showing a blank screen.
+- Video thumbnails load reliably everywhere.
+- Legal pages read properly on phones.
+- Smarter use of YouTube data so channel discovery keeps running all day.
+
+## v1.5 · Account and navigation upgrades (November 29, 2026)
+
+- Edit your profile, verify your account with Google, and set up to three growth goals.
+- Breadcrumb navigation makes it easier to find your way back.
+
+## v1.4 · Monitoring, analytics and privacy (November 28, 2026)
+
+- Updated Privacy Policy: clearer disclosure of how Google user data is used, which service providers and AI providers are involved, and how backups are handled.
+- Better error monitoring, with a separate staging environment and alerts for scheduled jobs and backups.
+- Accurate page-view and checkout analytics.
+- Admin traffic reports fixed.
+- Backup restore tests now alert on failure.
+
+## v1.3 · On-demand off-site backups (November 28, 2026)
+
+- Admins can trigger an off-site backup on demand and see the result of the last one.
+
+## v1.2.1 · Backup fix (November 28, 2026)
+
+- Fixed a case where the nightly backup could stop early.
+
+## v1.2 · Off-site backups (November 28, 2026)
+
+- Daily off-site backups, with an automatic monthly test that restores them to prove they work.
+- Backups expire within 30 days, in line with the Privacy Policy.
+- Improved admin health checks for connected YouTube accounts.
+
+## v1.1 · Background job engine (November 27, 2026)
+
+- Background work (refreshes, reports, discovery) now runs in its own dedicated process from a durable job queue, so heavy jobs never slow down the site.
+- Accurate API quota tracking across processes.
+
+## Independent infrastructure (November 26, 2026)
+
+- Creator Score Cards moved from its original hosted app builder to its own dedicated server, removing the last outside platform dependency.
+- Fixed a burst of repeated requests that could slow pages down.
+- Full backups, accurate revenue reporting, and the app's own file storage.
+- Updated for YouTube's changes to public view counts.
+- Completed a stability and security review.
