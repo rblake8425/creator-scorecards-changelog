@@ -4,6 +4,22 @@ Every production release of Creator Score Cards, newest first. Entries describe 
 
 <!-- New releases are inserted below this line automatically. -->
 
+## v2.0 · Channel Cards, Outlier Map, Topic Radar rebuild (December 13, 2026)
+
+- Channel Cards (Elite): a one-page profile of any competitor's last 30 uploads in one format, with snapshots you can compare over time and image export.
+- Outlier Map (Elite): every upload plotted against the channel's own typical performance, so breakout videos stand out at a glance.
+- Topic Radar rebuilt: outlier scores now measure each video against its own channel, searches are faster and cheaper, and saved searches can be re-run and compared. Pro plans get monthly searches.
+- SEO Radar returns far more search suggestions, and keyword reports can now be saved, re-run and compared.
+- Suggested competitors are ranked by how closely they match your channel and format.
+- Video format (Shorts, long-form, live) now comes only from YouTube's own classification, everywhere in the app.
+- More honest numbers: no invented keyword volumes, real comment sentiment counts, corrected milestone projections and upload cadence, and real competitor history in Compare Performance.
+- Clearer AI grading for titles and thumbnails on a published 1 to 5 rubric.
+- Every metric we calculate is labelled as our own analysis of public YouTube data.
+- A short first-visit walkthrough for new users.
+- Fairer benchmarks that count each real channel once.
+- Terms of Service updated.
+- Automated browser testing on every change.
+
 ## v1.9 · Nightly competitor tracking and trusted scores (November 30, 2026)
 
 - Tracked competitors now refresh automatically every night, so your competitive view is always current.
