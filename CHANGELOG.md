@@ -4,6 +4,10 @@ Every production release of Creator Score Cards, newest first. Entries describe 
 
 <!-- New releases are inserted below this line automatically. -->
 
+## v2.0.1 · Decisions API fix (December 13, 2026)
+
+- Fixed AI judging for suggested competitors, Topic Radar relevance and comment sentiment, which were falling back to the older method.
+
 ## v2.0 · Channel Cards, Outlier Map, Topic Radar rebuild (December 13, 2026)
 
 - Channel Cards (Elite): a one-page profile of any competitor's last 30 uploads in one format, with snapshots you can compare over time and image export.
