@@ -4,6 +4,22 @@ Every production release of Creator Score Cards, newest first. Entries describe 
 
 <!-- New releases are inserted below this line automatically. -->
 
+## v2.1 · Privacy, legal compliance and SEO rebuild (December 17, 2026)
+
+- Privacy choices: analytics, affiliate tracking and session replay now run only after you opt in, and the browser Global Privacy Control signal is honored.
+- Marketing emails are opt-in, and every email has a one-click unsubscribe.
+- New accounts confirm they are 18 or older.
+- Auto-renewal terms appear beside every subscribe button, every price shown comes straight from billing, and the free trial is 14 days everywhere.
+- A copyright page and takedown process for rights holders.
+- Fonts and all images are now served by the app itself.
+- Terms of Service and Privacy Policy updated.
+- Keyword competition score rebuilt from the strength of the channels that actually rank, with the scoring criteria shown.
+- More accurate SEO rank tracking and keyword gaps.
+- Shorts, long-form and live are identified by one classifier with extra checks, the same way everywhere.
+- Comment sentiment now comes from one source across the app.
+- Fixed an error that stopped some large reports from loading, and a crash when a page loaded right after an update.
+- The in-app changelog now updates automatically with every release.
+
 ## v2.0.1 · Decisions API fix (December 13, 2026)
 
 - Fixed AI judging for suggested competitors, Topic Radar relevance and comment sentiment, which were falling back to the older method.
